@@ -43,13 +43,13 @@ I build full-stack applications end to end, from the database schema and REST AP
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><img src="./assets/logos/gearage.svg" width="32" height="36" align="absmiddle" alt=""> Gearage</h3>
+      <h3><a href="https://github.com/youssefry01/gearage"><img src="./assets/logos/gearage.svg" width="32" height="36" align="absmiddle" alt=""><img src="./assets/titles/gearage.svg" height="36" align="absmiddle" alt="Gearage"></a></h3>
       <p>A bilingual PC hardware store for the Egyptian market. Stock moves inside locked transactions so nothing oversells, bundles take their stock from their parts, and only a signed webhook can mark an order as paid. It comes with a PC builder that checks compatibility and a full back office, and over 3,700 automated tests cover it. The live site is a demo: payments run in test mode.</p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Prisma</code> <code>Playwright</code></p>
       <p><a href="https://gearage-store.vercel.app">Live</a> · <a href="https://github.com/youssefry01/gearage">Code</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><img src="./assets/logos/printova.svg" width="32" height="36" align="absmiddle" alt=""> Printova</h3>
+      <h3><a href="https://github.com/youssefry01/printova"><img src="./assets/logos/printova.svg" width="32" height="36" align="absmiddle" alt=""><img src="./assets/titles/printova.svg" height="36" align="absmiddle" alt="Printova"></a></h3>
       <p>Printer spare-parts store and maintenance booking in one platform, with five role-based dashboards, automatic technician assignment, order tracking and price history.</p>
       <p><code>Next.js</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>JWT</code></p>
       <p><a href="https://printova.vercel.app">Live</a> · <a href="https://github.com/youssefry01/printova">Code</a></p>
@@ -57,13 +57,13 @@ I build full-stack applications end to end, from the database schema and REST AP
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><img src="./assets/logos/ustore.png" width="32" height="36" align="absmiddle" alt=""> U-Store</h3>
+      <h3><a href="https://github.com/youssefry01/u-store"><img src="./assets/logos/ustore.png" width="32" height="36" align="absmiddle" alt=""><img src="./assets/titles/ustore.svg" height="36" align="absmiddle" alt="U-Store"></a></h3>
       <p>Marketplace for digital goods such as gift cards and game codes, with JWT authentication and an admin panel for products, orders and users.</p>
       <p><code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code></p>
       <p><a href="https://u-store-jet.vercel.app">Live</a> · <a href="https://github.com/youssefry01/u-store">Code</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><img src="./assets/logos/socialnest.png" width="32" height="36" align="absmiddle" alt=""> SocialNest</h3>
+      <h3><a href="https://github.com/youssefry01/socialnest"><img src="./assets/logos/socialnest.png" width="32" height="36" align="absmiddle" alt=""><img src="./assets/titles/socialnest.svg" height="36" align="absmiddle" alt="SocialNest"></a></h3>
       <p>Social platform with profiles, a follow system, post feeds, comments and media uploads.</p>
       <p><code>Django</code> <code>SQLite</code> <code>Tailwind CSS</code></p>
       <p><a href="https://socialnest-iviz.onrender.com">Live</a> · <a href="https://github.com/youssefry01/socialnest">Code</a></p>
