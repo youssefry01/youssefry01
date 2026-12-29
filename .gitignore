@@ -1,0 +1,6 @@
+.git
+**/desktop.ini
+
+# Ignore regular Word documents
+*.docx
+*.doc
