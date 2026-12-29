@@ -1,5 +1,5 @@
 <p>
-<img src="./assets/header.svg" width="100%" alt="Youssef Ramadan, Full-Stack Software Engineer. Computer Engineering student, Egypt.">
+<img src="./assets/header.svg" width="100%" alt="YR signature. Youssef Ramadan, Full-Stack Software Engineer. Computer Engineering student, Egypt.">
 </p>
 
 <p>
@@ -7,6 +7,8 @@
   <a href="./Resume.pdf"><img src="./assets/badges/resume.svg" height="38" alt="Resume"></a>
   <a href="https://www.linkedin.com/in/youssefry/"><img src="./assets/badges/linkedin.svg" height="38" alt="LinkedIn"></a>
   <a href="mailto:yousseframadan@proton.me"><img src="./assets/badges/email.svg" height="38" alt="Email"></a>
+  <a href="https://linktr.ee/yousseframadan"><img src="./assets/badges/linktree.svg" height="38" alt="Linktree"></a>
+  <a href="https://www.facebook.com/100044181843682"><img src="./assets/badges/facebook.svg" height="38" alt="Facebook"></a>
 </p>
 
 I build full-stack applications end to end, from the database schema and REST API to the web and mobile interfaces on top. Most of my work is in Spring Boot, Node.js and Next.js, with a focus on authentication, role-based access control and backend architecture.
@@ -83,11 +85,4 @@ I build full-stack applications end to end, from the database schema and REST AP
   <a href="https://coursera.org/share/ec0e815bac8d9178e8dad5b591a000cb"><img src="./assets/certificates/ibm-full-stack.svg" width="274" alt="IBM Full Stack Software Developer Professional Certificate"></a>
   <a href="https://coursera.org/share/d6451649ce480a03072a14795cbbe2f1"><img src="./assets/certificates/meta-front-end.svg" width="274" alt="Meta Front-End Developer Professional Certificate"></a>
   <a href="https://coursera.org/share/ac946e64b87e0524d83e9fbd5cc6127c"><img src="./assets/certificates/meta-back-end.svg" width="274" alt="Meta Back-End Developer Professional Certificate"></a>
-</p>
-
----
-
-<p align="center">
-  <a href="https://linktr.ee/yousseframadan">Linktree</a> ·
-  <a href="https://www.facebook.com/100044181843682">Facebook</a>
 </p>
