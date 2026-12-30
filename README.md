@@ -44,7 +44,7 @@ I build full-stack applications end to end, from the database schema and REST AP
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/youssefry01/gearage"><img src="./assets/logos/gearage.svg" width="32" height="36" align="absmiddle" alt=""><img src="./assets/titles/gearage.svg" height="36" align="absmiddle" alt="Gearage"></a></h3>
-      <p>A bilingual PC hardware store for the Egyptian market. Stock moves inside locked transactions so nothing oversells, bundles take their stock from their parts, and only a signed webhook can mark an order as paid. It comes with a PC builder that checks compatibility and a full back office, and over 3,700 automated tests cover it. The live site is a demo: payments run in test mode.</p>
+      <p>A bilingual PC hardware store for the Egyptian market. Stock moves inside locked transactions so nothing oversells, bundles take their stock from their parts, and only a signed webhook can mark an order as paid. Gift card codes are stored encrypted and delivered the moment an order is paid. It comes with a PC builder that checks compatibility and a full back office, and over 3,900 automated tests cover it. The live site is a demo: payments run in test mode.</p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Prisma</code> <code>Playwright</code></p>
       <p><a href="https://gearage-store.vercel.app">Live</a> · <a href="https://github.com/youssefry01/gearage">Code</a></p>
     </td>
